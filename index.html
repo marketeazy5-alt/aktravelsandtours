@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ak Travels & Tours - Your Journey, Our Passion. Professional travel services including luxury tours, adventure expeditions, and family vacations.">
+    <meta name="keywords" content="travel, tours, vacation, adventure, luxury travel, family trips">
+    <title>Ak Travels & Tours - Your Journey, Our Passion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-compass" aria-hidden="true"></i>
+                    <span>Ak Travels & Tours</span>
+                </div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#gallery" class="nav-link">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="nav-controls">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon" id="theme-icon"></i>
+                    </button>
+                    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="https://cdn.videvo.net/videvo_files/video/free/2019-06/small_watermarked/190607_1_25_11_preview.webm" type="video/webm">
+                <source src="https://cdn.videvo.net/videvo_files/video/free/2019-06/small_watermarked/190607_1_25_11_preview.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-up">
+                <i class="fas fa-star"></i>
+                <span>Premium Travel Experience</span>
+            </div>
+            <h1 class="hero-title animate-fade-up">
+                <span class="title-main">Ak Travels</span>
+                <span class="title-accent">& Tours</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up">Your Journey, Our Passion</p>
+            <p class="hero-description animate-fade-up">Discover extraordinary destinations with our expertly crafted travel experiences</p>
+            <div class="hero-buttons animate-fade-up">
+                <button class="cta-button primary" onclick="scrollToSection('services')">
+                    <span>Explore Destinations</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="cta-button secondary" onclick="scrollToSection('gallery')">
+                    <i class="fas fa-play"></i>
+                    <span>Watch Gallery</span>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Booking Activity Ticker -->
+    <div class="booking-ticker" id="booking-ticker">
+        <div class="ticker-content">
+            <div class="ticker-items" id="ticker-items">
+                <!-- Dynamic ticker items will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+   <!-- About Section -->
+<section class="about section reveal" id="about">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">About Us</h2>
+            <p class="section-subtitle">Crafting unforgettable journeys since our inception</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Your Trusted Travel Partner</h3>
+                <p>At Ak Travels & Tours, we believe that every journey should be extraordinary. With years of experience in the travel industry, we specialize in creating personalized travel experiences that exceed expectations.</p>
+                <p>Our team of dedicated travel experts works tirelessly to ensure that every detail of your trip is perfectly planned, from luxury accommodations to unique cultural experiences that create lasting memories.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h4 class="stat-number">100k+</h4>
+                        <p class="stat-label">Happy Customers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-number">50+</h4>
+                        <p class="stat-label">Destinations</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-number">13+</h4>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Discover our range of exceptional travel services</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Services will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Real experiences from our valued customers</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Testimonials will be loaded dynamically -->
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn prev" id="testimonial-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="testimonial-btn next" id="testimonial-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section class="section" id="tours">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Tours</h2>
+                <p class="section-subtitle">Carefully curated travel experiences with transparent pricing</p>
+            </div>
+            <div class="tours-grid" id="tours-grid">
+                <!-- Tours will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Media Gallery -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Travel Gallery</h2>
+                <p class="section-subtitle">Stunning destinations captured in high definition</p>
+            </div>
+            <div class="gallery-container">
+                <div class="gallery-slider" id="gallery-slider">
+                    <div class="gallery-item active">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Tropical Paradise" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Tropical Paradise</h3>
+                            <p>Maldives • 7 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Mountain Adventure" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Mountain Adventure</h3>
+                            <p>Nepal • 14 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://landescapes.org/wp-content/uploads/2022/11/Landescapes_July_2022-0414-2000x1332.jpg" alt="Urban Explorer" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Urban Explorer</h3>
+                            <p>Dubai • 5 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Desert Safari" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Desert Safari</h3>
+                            <p>Morocco • 10 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="European Culture" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>European Culture</h3>
+                            <p>Turkey • 8 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Island Getaway" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Island Getaway</h3>
+                            <p>Bali • 12 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Safari Adventure" loading="lazy">
+                        <div class="gallery-caption">
+                            <h3>Safari Adventure</h3>
+                            <p>Kenya • 9 Days</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                       
+                    <image src="https://cdn.pixabay.com/photo/2017/09/11/00/18/beach-2737460_1280.jpg" alt="Safari Adventure" loading="lazy">
+                            
+                        <div class="gallery-caption">
+                            <h3>Ocean Serenity</h3>
+                            <p>Seychelles • 6 Days</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-controls">
+                    <button class="gallery-btn prev" id="gallery-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="gallery-btn next" id="gallery-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="gallery-indicators" id="gallery-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                    <span class="indicator" data-slide="4"></span>
+                    <span class="indicator" data-slide="5"></span>
+                    <span class="indicator" data-slide="6"></span>
+                    <span class="indicator" data-slide="7"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof section">
+        <div class="container">
+            <div class="social-proof-grid">
+                <div class="trust-badges">
+                    <h3>Trusted by Travelers</h3>
+                    <div class="badges">
+                        <div class="badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Verified Agency</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-star"></i>
+                            <span>5-Star Rated</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure Booking</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="customer-photos">
+                    <h3>Happy Travelers</h3>
+                    <div class="photo-grid" id="customer-photos">
+                        <!-- Customer photos will be loaded dynamically -->
+                    </div>
+                </div>
+                <div class="live-stats">
+                    <h3>Live Statistics</h3>
+                    <div class="stats">
+                        <div class="live-stat">
+                            <span class="stat-number" id="total-bookings">0</span>
+                            <span class="stat-label">Total Bookings</span>
+                        </div>
+                        <div class="live-stat">
+                            <span class="stat-number" id="active-tours">0</span>
+                            <span class="stat-label">Active Tours</span>
+                        </div>
+                        <div class="live-stat">
+                            <span class="stat-number" id="satisfaction-rate">0</span>
+                            <span class="stat-label">Satisfaction Rate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to start your next adventure?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <a href="tel:+923153800777" class="contact-link">+92 315 3800777</a>
+                            <!-- NEW PHONE NUMBER ADDED -->
+                            <a href="tel:+97431025208" class="contact-link">+974 3102 5208</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <a href="mailto:aktravelandtours25@gmail.com" class="contact-link">aktravelandtours25@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-facebook"></i>
+                        <div>
+                            <h4>Follow Us</h4>
+                            <a href="https://www.facebook.com/share/1Fd9T1RKcA/" target="_blank" class="contact-link">Facebook Page</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Main Office</h4>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Qatar Office</h4>
+                            <p>Doha, Qatar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Select Service</option>
+                                <option value="luxury-tours">Luxury Tours</option>
+                                <option value="adventure">Adventure Expeditions</option>
+                                <option value="family">Family Vacations</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+         <div class="map-container">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3607.6787811806053!2d51.50163668!3d25.28138893!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dac45380bff1%3A0xb052bcb34fb61413!2sRoyal%20Plaza%20Mall!5e0!3m2!1sen!2s!4v1754505902602!5m2!1sen!2s" 
+    width="100%" 
+    height="450" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-compass"></i>
+                        <span>Ak Travels & Tours</span>
+                    </div>
+                    <p>Your journey, our passion. Creating unforgettable travel experiences worldwide.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Fd9T1RKcA/" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/aktravelsqatar/" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@umairch143?si=boaaXbi8MeBNNUeu" aria-label="youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                         </a>
+                        <a href="https://www.tiktok.com/@purenext" aria-label="tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#" id="admin-link">Admin Panel</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Luxury Tours</a></li>
+                        <li><a href="#services">Adventure Expeditions</a></li>
+                        <li><a href="#services">Family Vacations</a></li>
+                        <li><a href="#services">Custom Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><a href="tel:+923153800777">+92 315 3800777</a></li>
+                        <!-- NEW PHONE NUMBER ADDED -->
+                        <li><a href="tel:+97431025208">+974 3102 5208</a></li>
+                        <li><a href="mailto:aktravelandtours25@gmail.com">aktravelandtours25@gmail.com</a></li>
+                        <li>Karachi, Pakistan</li>
+                        <li>Doha, Qatar</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ak Travels & Tours. All rights reserved.</p>
+                <button class="admin-access" id="admin-access" title="Admin Panel">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel" id="admin-panel">
+        <div class="admin-overlay" id="admin-overlay"></div>
+        <div class="admin-container">
+            <div class="admin-header">
+                <h3>Admin Panel</h3>
+                <button class="admin-close" id="admin-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <!-- Password Protection -->
+            <div class="admin-auth" id="admin-auth">
+                <div class="auth-form">
+                    <h4>Enter Password</h4>
+                    <input type="password" id="admin-password" placeholder="Password">
+                    <button id="admin-login">Login</button>
+                </div>
+            </div>
+
+            <!-- Admin Content -->
+            <div class="admin-content" id="admin-content" style="display: none;">
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-tab="services">Services</button>
+                    <button class="admin-tab" data-tab="tours">Tours</button>
+                    <button class="admin-tab" data-tab="testimonials">Testimonials</button>
+                    <button class="admin-tab" data-tab="company">Company Info</button>
+                    <button class="admin-tab" data-tab="social-proof">Social Proof</button>
+                </div>
+
+                <!-- Services Tab -->
+                <div class="admin-tab-content active" id="services-tab">
+                    <div class="admin-section">
+                        <h4>Manage Services</h4>
+                        <div class="admin-form">
+                            <input type="text" id="service-title" placeholder="Service Title">
+                            <textarea id="service-description" placeholder="Service Description"></textarea>
+                            <input type="text" id="service-icon" placeholder="Font Awesome Icon Class">
+                            <button id="add-service">Add Service</button>
+                        </div>
+                        <div class="admin-list" id="services-list"></div>
+                    </div>
+                </div>
+
+                <!-- Tours Tab -->
+                <div class="admin-tab-content" id="tours-tab">
+                    <div class="admin-section">
+                        <h4>Manage Tours</h4>
+                        <div class="admin-form">
+                            <input type="text" id="tour-title" placeholder="Tour Title">
+                            <input type="text" id="tour-destination" placeholder="Destination">
+                            <input type="number" id="tour-duration" placeholder="Duration (days)" min="1">
+                            <input type="number" id="tour-price" placeholder="Price ($)" min="0">
+                            <textarea id="tour-description" placeholder="Tour Description"></textarea>
+                            <input type="url" id="tour-image" placeholder="Image URL">
+                            <select id="tour-category">
+                                <option value="">Select Category</option>
+                                <option value="luxury">Luxury</option>
+                                <option value="adventure">Adventure</option>
+                                <option value="family">Family</option>
+                                <option value="budget">Budget</option>
+                                <option value="cultural">Cultural</option>
+                            </select>
+                            <button id="add-tour">Add Tour</button>
+                        </div>
+                        <div class="admin-list" id="tours-list"></div>
+                    </div>
+                </div>
+
+                <!-- Testimonials Tab -->
+                <div class="admin-tab-content" id="testimonials-tab">
+                    <div class="admin-section">
+                        <h4>Manage Testimonials</h4>
+                        <div class="admin-form">
+                            <input type="text" id="testimonial-name" placeholder="Customer Name">
+                            <input type="text" id="testimonial-location" placeholder="Location">
+                            <textarea id="testimonial-text" placeholder="Testimonial Text"></textarea>
+                            <input type="number" id="testimonial-rating" placeholder="Rating (1-5)" min="1" max="5">
+                            <button id="add-testimonial">Add Testimonial</button>
+                        </div>
+                        <div class="admin-list" id="testimonials-list"></div>
+                    </div>
+                </div>
+
+                <!-- Company Info Tab -->
+                <div class="admin-tab-content" id="company-tab">
+                    <div class="admin-section">
+                        <h4>Company Information</h4>
+                        <div class="admin-form">
+                            <textarea id="company-about" placeholder="About Us Content"></textarea>
+                            <input type="text" id="company-phone" placeholder="Phone Number">
+                            <input type="email" id="company-email" placeholder="Email Address">
+                            <button id="update-company">Update Info</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Proof Tab -->
+                <div class="admin-tab-content" id="social-proof-tab">
+                    <div class="admin-section">
+                        <h4>Social Proof Management</h4>
+                        <div class="admin-subsection">
+                            <h5>Live Statistics</h5>
+                            <div class="admin-form">
+                                <input type="number" id="total-bookings-input" placeholder="Total Bookings">
+                                <input type="number" id="active-tours-input" placeholder="Active Tours">
+                                <input type="text" id="satisfaction-rate-input" placeholder="Satisfaction Rate (e.g., 98%)">
+                                <button id="update-stats">Update Statistics</button>
+                            </div>
+                        </div>
+                        <div class="admin-subsection">
+                            <h5>Booking Notifications</h5>
+                            <div class="admin-form">
+                                <input type="text" id="notification-text" placeholder="Notification Message">
+                                <button id="add-notification">Add Notification</button>
+                            </div>
+                            <div class="admin-list" id="notifications-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"></script>
+</body>
+</html>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const logo = document.querySelector(".nav-logo");
+    if (logo) {
+        logo.innerHTML = "";
+
+        // Push logo + text further left
+        logo.style.marginLeft = "-55px";
+
+        // Create image
+        const logoImg = document.createElement("img");
+        logoImg.src = "images/ak_logo_icon.jpg.png";
+        logoImg.alt = "AK Travels & Tours Logo";
+
+        // Keep navbar height fixed, scale up visually
+        logoImg.style.height = "35px";
+        logoImg.style.width = "auto";
+        logoImg.style.transform = "scale(2.5)"; // bigger
+        logoImg.style.transformOrigin = "left center";
+        logoImg.style.marginRight = "40px"; // bigger gap between logo & text
+        logoImg.style.objectFit = "contain";
+        logoImg.style.display = "inline-block";
+
+        logo.appendChild(logoImg);
+        logo.appendChild(document.createTextNode("AK Travels & Tours"));
+    }
+});
+</script>
+
